@@ -4,6 +4,7 @@ items = [
     "bread",
     "milk",
     "eggs",
+    "orang",
     "cucumber",
     "tomato",
 ]

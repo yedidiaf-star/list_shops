@@ -4,6 +4,8 @@ items = [
     "bread",
     "milk",
     "eggs",
+    "apple",
+    "banana",
 ]
 
 print("Shopping List:")

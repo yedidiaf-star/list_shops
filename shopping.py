@@ -9,7 +9,7 @@ items = [
     "mango",
     "cucumber",
     "tomato",
-    "apple",
+    "apple"
 ]
 
 print("Shopping List:")
